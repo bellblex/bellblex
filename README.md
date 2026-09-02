@@ -1,4 +1,4 @@
-# 🌸 Eduarda Magno 🌸
+# Eduarda Magno
 
 Welcome! Here, you'll find an overview of my programming skills, projects, and contributions. Feel free to explore my work and reach out to collaborate!
 
