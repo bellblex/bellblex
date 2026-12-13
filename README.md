@@ -50,6 +50,8 @@
   <img src="https://cdn.simpleicons.org/opengl/57606a" alt="OpenGL" title="OpenGL" height="30">&nbsp;&nbsp;&nbsp;
 </p>
 
+<br>
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bellblex&layout=compact&hide_border=true&bg_color=00000000&title_color=24292f&text_color=57606a&card_width=320" alt="Most used languages">
 </p>
